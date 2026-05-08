@@ -1,3 +1,13 @@
 <resources>
     <string name="app_name">30Days</string>
+    <string name="title1">Spend 15 minutes outdoors</string>
+    <string name="title2">Drink 8 glasses of water</string>
+    <string name="title3">Write 3 things you\'re grateful for</string>
+    <string name="title4">Do a 10-minute stretch</string>
+    <string name="title5">Read for 20 minutes</string>
+    <string name="description1">Staying hydrated is one of the simplest things you can do for your health. Set reminders throughout the day to keep sipping.</string>
+    <string name="description2">Take a few quiet minutes in the morning or evening to jot down three things that brought you joy or peace today.</string>
+    <string name="description3">Release tension from your body with a gentle full-body stretch. Focus on your neck, shoulders, back, and legs.</string>
+    <string name="description4">Put some time on your calendar to take a walk outside or maybe even take a meeting while you\'re strolling through your neighborhood.</string>
+    <string name="description5">Pick up that book you\'ve been meaning to start. Even 20 minutes of reading a day adds up to over 12 books a year.</string>
 </resources>
